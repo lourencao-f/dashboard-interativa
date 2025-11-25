@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Financeiro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Dashboard Financeiro</h1>
+</header>
+
+<section class="cards">
+
+    <div class="card">
+        <h2>Entradas</h2>
+        <p id="entradas">0</p>
+    </div>
+
+    <div class="card">
+        <h2>Saídas</h2>
+        <p id="saidas">0</p>
+    </div>
+
+    <div class="card">
+        <h2>Saldo</h2>
+        <p id="saldo">0</p>
+    </div>
+
+</section>
+
+<section class="form">
+    <h3>Adicionar transação</h3>
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="number" id="valor" placeholder="Valor">
+    <select id="tipo">
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+    </select>
+    <button onclick="adicionar()">Adicionar</button>
+</section>
+
+<section class="lista">
+    <h3>Transações</h3>
+    <ul id="lista"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
